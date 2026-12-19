@@ -262,3 +262,10 @@ gh repo view tlf2232003-lgtm/pdf-invoice-csv-lite --json url,homepageUrl9 — Pa
 - Self-contained dark-mode interactive HTML Financial Audit Dashboard with SVG monthly spend chart & live search
 
 Browse & get the Pro Toolkit: https://soldevtools.sell.app/product/pdf-invoice-to-excel-duplicate-auditor-pro-v10
+
+## More Free Offline Tools
+
+- Free browser calculators: https://tlf2232003-lgtm.github.io/dev-finance-tools/
+- pdf-invoice-csv-lite (PyPI): https://pypi.org/project/pdf-invoice-csv-lite/ — offline PDF invoices/receipts to CSV
+- Open-source MIT repos: https://github.com/tlf2232003-lgtm/pdf-invoice-csv-lite · https://github.com/tlf2232003-lgtm/llm-cost-auditor-lite · https://github.com/tlf2232003-lgtm/sol-fee-inspector · https://github.com/tlf2232003-lgtm/tablesnap-chrome-extension
+- Pro automation toolkits: https://soldevtools.sell.app
