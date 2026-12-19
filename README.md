@@ -240,7 +240,7 @@ Upgrade to **Local PDF Invoice & Statement Batch-to-Excel/CSV Pro Toolkit v1.0 (
 - Auto-categorizes vendors via customizable JSON rules and normalizes multi-currency totals to USD
 - Self-contained dark-mode interactive HTML Financial Audit Dashboard with SVG monthly spend chart & live search
 
-Browse & get the Pro Toolkit: https://soldevtools.sell.app
+Browse & get the Pro Toolkit: https://soldevtools.sell.app/product/pdf-invoice-to-excel-duplicate-auditor-pro-v10
 EOF
 
 git init -b main
@@ -252,7 +252,7 @@ gh auth setup-git
 gh repo create tlf2232003-lgtm/pdf-invoice-csv-lite --public --source=. --remote=origin --push \
   --description "100% offline, zero-dependency Python CLI to batch-convert local PDF invoices & receipts into clean Excel-ready CSV."
 gh repo edit tlf2232003-lgtm/pdf-invoice-csv-lite \
-  --homepage "https://soldevtools.sell.app" \
+  --homepage "https://soldevtools.sell.app/product/pdf-invoice-to-excel-duplicate-auditor-pro-v10" \
   --add-topic pdf --add-topic invoice --add-topic csv --add-topic excel \
   --add-topic python --add-topic cli --add-topic automation --add-topic accounting
 gh repo view tlf2232003-lgtm/pdf-invoice-csv-lite --json url,homepageUrl9 — PayPal, Card, Apple Pay, Google Pay, USDC/SOL accepted)**:
@@ -261,4 +261,4 @@ gh repo view tlf2232003-lgtm/pdf-invoice-csv-lite --json url,homepageUrl9 — Pa
 - Auto-categorizes vendors via customizable JSON rules and normalizes multi-currency totals to USD
 - Self-contained dark-mode interactive HTML Financial Audit Dashboard with SVG monthly spend chart & live search
 
-Browse & get the Pro Toolkit: https://soldevtools.sell.app
+Browse & get the Pro Toolkit: https://soldevtools.sell.app/product/pdf-invoice-to-excel-duplicate-auditor-pro-v10
